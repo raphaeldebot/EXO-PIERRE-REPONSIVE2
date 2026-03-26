@@ -7,14 +7,12 @@
 header {
     background-color: black;
     width: 100vw;
-}
-
-.logo-iconeburger {
     display: flex;
     align-items: center;
     flex-wrap: nowrap;
     justify-content: space-between;
 }
+
 
 .logocf {
     margin: 10px;
@@ -26,15 +24,31 @@ header {
 .iconeburger {
     margin: 10px;
     width: 2.5rem;
+    z-index: 10;
 }
 
 .menu {
+
+    position: absolute;
+    top: 50px;
+    right: 0;
     display: flex;
     flex-direction: column;
-    color: white;
+
     text-decoration: none;
     list-style: none;
     gap: 10px;
+    display: none;
+
+
+    background-color: black;
+    padding: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    list-style: none;
+    color: white;
 }
 
 p {
@@ -44,7 +58,7 @@ p {
 }
 
 
-@media screen and ( 500px < width < 1400px) {
+@media screen and (500px < width < 1400px) {
     header {
         justify-content: space-between;
         display: flex;
@@ -58,14 +72,16 @@ p {
     }
 
     .menu {
+        display: flex;
         flex-direction: row;
-
+        position: static;
     }
 
     .iconeburger {
         display: none;
     }
-    .logocf{
+
+    .logocf {
         width: 7rem;
     }
 }
@@ -83,14 +99,16 @@ p {
     }
 
     .menu {
+        display: flex;
         flex-direction: row;
-
+    top: 20px;
     }
 
     .iconeburger {
         display: none;
     }
-    .logocf{
+
+    .logocf {
         width: 7rem;
     }
 }
